@@ -199,9 +199,6 @@ function ObjectView(): JSX.Element {
 						to="/do/$className"
 					>
 						{params.className}
-						{namespaceId !== params.className && (
-							<span className="text-text-secondary">({namespaceId})</span>
-						)}
 					</Link>,
 					<span
 						className="flex items-center gap-1 font-mono text-xs [&_button]:opacity-100"
