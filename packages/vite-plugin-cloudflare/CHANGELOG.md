@@ -1,5 +1,13 @@
 # @cloudflare/vite-plugin
 
+## 1.31.1
+
+### Patch Changes
+
+- Updated dependencies [[`96ee5d4`](https://github.com/cloudflare/workers-sdk/commit/96ee5d465833f4887653078115acea40de2893c0), [`78cbe37`](https://github.com/cloudflare/workers-sdk/commit/78cbe37a3a2ed0c5213fca603f61e3acd4d807e4)]:
+  - wrangler@4.81.0
+  - miniflare@4.20260401.0
+
 ## 1.31.0
 
 ### Minor Changes
